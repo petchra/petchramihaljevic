@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Moj Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Montserrat:wght@300;500&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <header>
+    <h1 class="fade-in">Moj Portfolio</h1>
+    <p class="subtitle fade-in">Petra Mihaljević</p>
+  </header>
+
+  <main>
+    <section class="about">
+      <h2>O meni</h2>
+      <p>Bok! Ja sam studentica na Grafičkom fakultetu.
+      Ova stranica prikazuje neke od mojih radova.</p>
+    </section>
+
+   <section class="gallery">
+  <h2>Galerija</h2>
+  <div class="image-grid">
+    <img src="images/photo1.jpeg" alt="Fotografija 1">
+    <img src="images/photo2.jpg" alt="Fotografija 2">
+    <img src="images/photo3.JPG" alt="Fotografija 3">
+    <img src="images/photo4.JPG" alt="Fotografija 4">
+  </div>
+</section>
+
+
+
+    <section class="feedback">
+      <h2>Povratne informacije</h2>
+      <p>Imaš komentar ili mišljenje o mom radu? Podijeli ga ispod — voljela bih čuti tvoje mišljenje.</p>
+      
+      <form>
+        <fieldset>
+          <legend>Ostavi svoj komentar</legend>
+
+          <label for="ime">Ime</label>
+          <input type="text" id="ime" name="ime" placeholder="Tvoje ime">
+
+          <label for="reakcija">Tvoja reakcija</label>
+          <select id="reakcija" name="reakcija">
+            <option value="inspirirano">Inspirirano</option>
+            <option value="znatizeljno">Znatiželjno</option>
+            <option value="neutralno">Neutralno</option>
+          </select>
+
+          <label for="komentar">Komentar</label>
+          <input list="brziKomentari" id="komentar" name="komentar" placeholder="Upiši ili odaberi komentar">
+          <datalist id="brziKomentari">
+            <option value="Odličan stil!"></option>
+            <option value="Sviđa mi se raspored i boje"></option>
+            <option value="Zanimljiv koncept"></option>
+          </datalist>
+
+          <button type="submit">Pošalji</button>
+        </fieldset>
+      </form>
+    </section>
+  </main>
+
+  
+</body>
+</html>
